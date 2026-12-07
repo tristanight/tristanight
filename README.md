@@ -1,10 +1,29 @@
-- 👋 Hi, I’m @tristanight , you can find my personal work everywhere through - https://linktr.ee/artoftristanight
-- 👀 I’m interested in art and creative hacks/shortcuts...
-- 🌱 I’m currently and continuously learning arts related to concepting, storyboarding, illustrating for multi-media purposes beyond fine-arts...
-- 💞️ I’m looking to collaborate on digital art projects, as well as have other creatives collaborate with me on a digital collection my team is currently working on for the web3 space...
-- 📫 How to reach me is artoftristanight@gmail.com for corporate questioning and collaboration, or  for private enquiries and requests...
+### Hey, I'm Tristan 🕯️
 
-<!---
-tristanight/tristanight is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm an artist, poet and creative director from Cape Town. I draw dark, poetic worlds by hand, and I build the spaces they live in: galleries, comics, websites and now AI-powered workflows.
+
+I've painted leather jackets for collectors, shot black-and-white photography, made web3 collections and spent years building my comic, Witchtown. Lately I've been learning to use code and AI agents the way I use a brush, as tools that get the vision out of my head faster. This GitHub is where that side of my work lives.
+
+### 🛠️ What I'm building
+
+- **[Gallery ForgetMeNot](https://instagram.com/galleryfmn)**: a Cape Town gallery bridging IRL fine art, contemplative digital art and web3, built around remembrance in a fast-changing digital world.
+- **[Nights World of Witchtown](https://instagram.com/witchtown)**: my dark-fantasy, gothic-western comic (since 2017), now growing into audio and lore.
+- **bytristanight.com**: my personal site, coming back online.
+- **Creative direction for clients**: visual audits, rebrands and website refresh strategy.
+- **AI creative workflows**: image, motion and audio pipelines, plus small agents that handle the repetitive work so I have more time to draw.
+
+### 🧰 My toolkit
+
+**Creative:** hand drawing & ink · photography · AI image, video and voice tools
+**Build:** Claude & AI coding agents · GitHub · Hostinger
+**Web3:** Solana · Monad
+
+### 🌱 Currently learning
+
+AI agents and automation · 3D with AI · motion and video · shipping small web tools
+
+### 🤝 Let's work together
+
+I'm open to creative direction work, collaborations with artists and galleries, and illustration commissions.
+
+📫 **artoftristanight@gmail.com** · 🔗 **[All my links](https://linktr.ee/artoftristanight)** · 📸 **[@tristanight](https://instagram.com/tristanight)**
