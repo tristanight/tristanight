@@ -8,7 +8,7 @@ I've painted leather jackets for collectors, shot black-and-white photography, m
 
 - **[Gallery ForgetMeNot](https://instagram.com/galleryfmn)**: a Cape Town gallery bridging IRL fine art, contemplative digital art and web3, built around remembrance in a fast-changing digital world.
 - **[Nights World of Witchtown](https://instagram.com/witchtown)**: my dark-fantasy, gothic-western comic (since 2017), now growing into audio and lore.
-- **bytristanight.com**: my personal site, coming back online.
+- **https://tristanight.art**: my personal site, is updated and backed up.
 - **Creative direction for clients**: visual audits, rebrands and website refresh strategy.
 - **AI creative workflows**: image, motion and audio pipelines, plus small agents that handle the repetitive work so I have more time to draw.
 
